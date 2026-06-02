@@ -1,0 +1,32 @@
+config {
+    type: "table",
+    description: "Description of the table.",
+    columns: {
+        number: "Description of the first column",
+        name: "Description of the second column",
+        age :"description of the third column",
+        salary:"description of the fourth column"
+
+    }
+   
+   
+}
+
+SELECT
+  1 AS number,
+  "Chandan kumar bk" AS name,
+     23 as age,
+     45000 as salary
+    union all
+SELECT
+      2 AS number,
+     "ram" AS name,
+      22 as age,
+     47000 as salary
+    union all
+SELECT
+   3 AS number,
+  "sam" AS name,
+    25 as age,
+    49000 as salary
+

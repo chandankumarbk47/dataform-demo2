@@ -1,0 +1,7 @@
+config {
+    type:"view"
+}
+select
+max(salary) as max_salary,
+sum(salary) as total_salary
+from ${ref("test_table")}
