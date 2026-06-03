@@ -1,0 +1,9 @@
+config {
+  type: "table"
+}
+
+SELECT * FROM ${ref("agg_1")}
+UNION ALL
+SELECT * FROM ${ref("agg_2")}
+UNION ALL
+SELECT * FROM ${ref("agg_3")}
